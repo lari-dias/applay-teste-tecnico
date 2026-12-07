@@ -1,0 +1,290 @@
+/* Configurações gerais da página */
+body {
+  background-color: #f1f5f9;
+  color: #334155;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+/* Área principal do sistema */
+.main {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+}
+
+/* Título da página */
+.main h1 {
+  color: #1e293b;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Campos de entrada */
+.form-control {
+  min-height: 44px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Destaque dos campos selecionados */
+.form-control:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Campo de busca */
+#search {
+  background-color: #f8fafc;
+}
+
+/* Área responsiva da tabela */
+.table-responsive {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+/* Tabela de candidatos */
+.main table {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 14px;
+  min-width: 1050px;
+}
+
+/* Cabeçalho da tabela */
+.main table thead {
+  font-weight: bold;
+}
+
+/* Cor e espaçamento do cabeçalho */
+.main table thead th {
+  --bs-table-bg: #1e293b;
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 16px 12px;
+  white-space: nowrap;
+}
+
+/* Células da tabela */
+.main table tbody td {
+  padding: 14px 12px;
+  vertical-align: middle;
+  border-color: #e2e8f0;
+}
+
+/* Destaque ao passar o mouse sobre uma linha */
+.main table tbody tr:hover {
+  --bs-table-accent-bg: #eff6ff;
+}
+
+/* Evitar quebra de linha em CPF, celular e botões */
+.main table td:nth-child(1),
+.main table td:nth-child(3),
+.main table td:nth-child(6),
+.main table td:nth-child(8),
+.main table td:nth-child(9) {
+  white-space: nowrap;
+}
+
+/* Estilização geral dos botões */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+/* Botão Novo Candidato */
+.btn-primary {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  min-height: 44px;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+/* Botão Editar */
+.btn-warning {
+  background-color: #fef3c7;
+  border-color: #fde68a;
+  color: #92400e;
+}
+
+.btn-warning:hover {
+  background-color: #fde68a;
+  border-color: #fcd34d;
+  color: #78350f;
+}
+
+/* Botão Remover */
+.btn-danger {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.btn-danger:hover {
+  background-color: #fecaca;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+/* Botões da tabela */
+.main table .btn {
+  padding: 7px 12px;
+  white-space: nowrap;
+}
+
+/* Janela do formulário */
+.modal-content {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+/* Cabeçalho do formulário */
+.modal-header {
+  background-color: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 20px;
+}
+
+.modal-title {
+  color: #1e293b;
+}
+
+/* Conteúdo do formulário */
+.modal-body {
+  padding: 24px;
+}
+
+/* Rótulos dos campos */
+.form-label {
+  color: #334155;
+  font-weight: 500;
+}
+
+/* Títulos dos grupos de opções */
+legend {
+  color: #1e293b;
+}
+
+/* Checkboxes e radios selecionados */
+.form-check-input:checked {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+/* Rodapé do formulário */
+.modal-footer {
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  padding: 16px 20px;
+}
+
+/* Botões do formulário */
+.modal-footer .btn {
+  padding: 10px 20px;
+}
+
+/* Personalização dos alertas SweetAlert2 */
+.swal2-popup {
+  border-radius: 16px !important;
+}
+
+/* Mensagem de lista vazia */
+.lista-vazia {
+  text-align: center;
+  padding: 40px 20px;
+  color: #64748b;
+}
+
+/* Ícone da mensagem */
+.lista-vazia i {
+  font-size: 38px;
+  color: #94a3b8;
+  margin-bottom: 16px;
+}
+
+/* Título da mensagem */
+.lista-vazia h5 {
+  color: #334155;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Texto de orientação */
+.lista-vazia p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* Fundo da linha vazia */
+.main table .linha-vazia td {
+  background-color: #ffffff;
+  --bs-table-accent-bg: transparent;
+  white-space: normal;
+  padding: 0;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 767px) {
+
+  .main {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .main h1 {
+    font-size: 22px;
+  }
+
+  .modal-body {
+    padding: 16px;
+  }
+
+  .modal-header {
+    padding: 16px;
+  }
+
+  .modal-footer {
+    padding: 12px;
+  }
+
+  .modal-footer .btn {
+    padding: 8px 14px;
+  }
+
+  .main table {
+    font-size: 13px;
+  }
+
+  .main table tbody td {
+    padding: 10px;
+  }
+
+  /* Manter a mensagem visível na área do celular */
+  .lista-vazia {
+    position: sticky;
+    left: 0;
+    width: calc(100vw - 60px);
+    padding: 30px 12px;
+  }
+
+  .lista-vazia i {
+    font-size: 32px;
+  }
+
+  .lista-vazia h5 {
+    font-size: 16px;
+  }
+
+  .lista-vazia p {
+    font-size: 13px;
+  }
+}
